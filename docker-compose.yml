@@ -72,9 +72,9 @@ services:
 
   docker-proxy:
     image: alpine/socat
-    command: "TCP4-LISTEN:2375,fork,reuseaddr UNIX-CONNECT:/var/run/docker.sock"
+    command: "TCP4-LISTEN:2475,fork,reuseaddr UNIX-CONNECT:/var/run/docker.sock"
     ports:
-      - "2376:2375"
+      - "2476:2475"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     networks:
